@@ -1,5 +1,5 @@
 {
-	"name": "vibes-plantmap",
+	"name": "@bztes/vibes-plantmap",
 	"private": true,
 	"packageManager": "pnpm@12.16.1",
 	"version": "0.5.0",

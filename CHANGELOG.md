@@ -1,4 +1,4 @@
-# vibes-plantmap
+# @bztes/vibes-plantmap
 
 ## 0.5.0
 
