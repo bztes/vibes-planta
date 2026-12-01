@@ -1,5 +1,11 @@
 # @bztes/vibes-planta
 
+## 0.6.0
+
+### Minor Changes
+
+- [`05924fb`](https://github.com/bztes/vibes-planta/commit/05924fb84e566b9dbd610cb2adde513b749176a2) Thanks [@bztes](https://github.com/bztes)! - Rename to Planta
+
 ## 0.5.0
 
 ### Minor Changes
