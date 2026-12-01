@@ -13,7 +13,7 @@
 	let adding = $state(false);
 </script>
 
-<svelte:head><title>{t`Species`} · {t`Admin`} · Plantmap</title></svelte:head>
+<svelte:head><title>{t`Species`} · {t`Admin`} · Planta</title></svelte:head>
 
 <section>
 	<div class="mb-3 flex items-center justify-between gap-4">

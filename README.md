@@ -1,13 +1,13 @@
-# Plantmap
+# Planta
 
 Plan where to plant trees and see how much room they need as they grow. Vibe coded.
 
 ## Setup
 
 ```sh
-mkdir -p plantmap && cd plantmap
-curl -fsSLO https://raw.githubusercontent.com/bztes/vibes-plantmap/main/compose.yaml
-curl -fsSL https://raw.githubusercontent.com/bztes/vibes-plantmap/main/.env.example -o .env
+mkdir -p planta && cd planta
+curl -fsSLO https://raw.githubusercontent.com/bztes/vibes-planta/main/compose.yaml
+curl -fsSL https://raw.githubusercontent.com/bztes/vibes-planta/main/.env.example -o .env
 docker compose up -d
 ```
 
@@ -17,10 +17,10 @@ Serve it over HTTPS behind a reverse proxy, or set `ORIGIN` for plain http. The 
 
 Settings go into `.env` next to `compose.yaml`:
 
-| Variable   | Description                                                                      |
-| ---------- | -------------------------------------------------------------------------------- |
-| `ORIGIN`   | Only for plain http: the URL Plantmap is opened with, e.g. `http://server:3000`. |
-| `DATA_DIR` | Host path of Plantmap's state (SQLite database). Default `./data`.               |
+| Variable   | Description                                                                    |
+| ---------- | ------------------------------------------------------------------------------ |
+| `ORIGIN`   | Only for plain http: the URL Planta is opened with, e.g. `http://server:3000`. |
+| `DATA_DIR` | Host path of Planta's state (SQLite database). Default `./data`.               |
 
 ## Updating
 

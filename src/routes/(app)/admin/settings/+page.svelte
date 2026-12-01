@@ -3,6 +3,6 @@
 	import SignupSetting from '#lib/components/admin/SignupSetting.svelte';
 </script>
 
-<svelte:head><title>{t`Settings`} · {t`Admin`} · Plantmap</title></svelte:head>
+<svelte:head><title>{t`Settings`} · {t`Admin`} · Planta</title></svelte:head>
 
 <SignupSetting />

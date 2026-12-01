@@ -225,7 +225,7 @@
 	}
 </script>
 
-<svelte:head><title>{plan.name} · Plantmap</title></svelte:head>
+<svelte:head><title>{plan.name} · Planta</title></svelte:head>
 
 <svelte:window
 	onkeydown={(e) => {

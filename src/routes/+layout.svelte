@@ -8,7 +8,7 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
-	<title>Plantmap</title>
+	<title>Planta</title>
 </svelte:head>
 
 {@render children()}

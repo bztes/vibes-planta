@@ -19,7 +19,7 @@
 	const signup = $derived(await getSignupState());
 </script>
 
-<svelte:head><title>{t`Sign up`} · Plantmap</title></svelte:head>
+<svelte:head><title>{t`Sign up`} · Planta</title></svelte:head>
 
 <AuthCard title={t`Create an account`} description={t`Plan where your trees go before you dig.`}>
 	{#if !signup.enabled}

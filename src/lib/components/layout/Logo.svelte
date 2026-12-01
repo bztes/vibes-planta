@@ -12,11 +12,11 @@
 
 <a
 	href={resolve('/')}
-	aria-label="Plantmap"
+	aria-label="Planta"
 	class="flex shrink-0 items-center gap-2 font-semibold tracking-tight text-stone-900"
 >
 	<span class="flex size-8 items-center justify-center rounded-lg bg-leaf-600 text-white">
 		<Trees class="size-5" />
 	</span>
-	<span class={[compact && 'max-md:hidden']}>Plantmap</span>
+	<span class={[compact && 'max-md:hidden']}>Planta</span>
 </a>

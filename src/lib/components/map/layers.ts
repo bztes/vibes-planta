@@ -41,21 +41,21 @@ const MATURE_PAINT = {
 };
 
 export const SOURCES = {
-	shadows: 'plantmap-shadows',
-	mature: 'plantmap-mature',
-	canopy: 'plantmap-canopy',
-	trunks: 'plantmap-trunks'
+	shadows: 'app-shadows',
+	mature: 'app-mature',
+	canopy: 'app-canopy',
+	trunks: 'app-trunks'
 } as const;
 
 /** Layers that react to clicks, topmost first. */
-export const TRUNK_LAYER = 'plantmap-trunk';
-export const CANOPY_LAYER = 'plantmap-canopy-fill';
-export const MATURE_LAYER = 'plantmap-mature-line';
+export const TRUNK_LAYER = 'app-trunk';
+export const CANOPY_LAYER = 'app-canopy-fill';
+export const MATURE_LAYER = 'app-mature-line';
 
 /** label background fills, by kind */
 const PILL_FILLS = { light: PAPER, dark: INK };
 type PillKind = keyof typeof PILL_FILLS;
-const pill = (kind: PillKind) => `plantmap-pill-${kind}`;
+const pill = (kind: PillKind) => `app-pill-${kind}`;
 /** wraps a pill image around a symbol's text, matching the `content` box in `pillImage` */
 const PILL_FIT = {
 	'icon-text-fit': 'both',
@@ -120,7 +120,7 @@ export function addTreeLayers(map: Map) {
 
 	// on the ground, below everything else of ours
 	map.addLayer({
-		id: 'plantmap-shadow',
+		id: 'app-shadow',
 		type: 'fill',
 		source: SOURCES.shadows,
 		paint: { 'fill-color': INK, 'fill-opacity': 0.3 }
@@ -139,7 +139,7 @@ export function addTreeLayers(map: Map) {
 	});
 	// soft shadow that lifts the crowns off the ground
 	map.addLayer({
-		id: 'plantmap-canopy-shadow',
+		id: 'app-canopy-shadow',
 		type: 'line',
 		source: SOURCES.canopy,
 		filter: ['!', ['get', 'faded']],
@@ -163,7 +163,7 @@ export function addTreeLayers(map: Map) {
 	const outlineWidth = ['case', ['get', 'selected'], 3, 2] as const;
 	// glow around the selected crown
 	map.addLayer({
-		id: 'plantmap-canopy-glow',
+		id: 'app-canopy-glow',
 		type: 'line',
 		source: SOURCES.canopy,
 		filter: ['==', ['get', 'selected'], true],
@@ -176,7 +176,7 @@ export function addTreeLayers(map: Map) {
 	});
 	// white ring under the selected outline, so it reads on any ground
 	map.addLayer({
-		id: 'plantmap-canopy-ring',
+		id: 'app-canopy-ring',
 		type: 'line',
 		source: SOURCES.canopy,
 		filter: ['==', ['get', 'selected'], true],
@@ -184,7 +184,7 @@ export function addTreeLayers(map: Map) {
 		paint: { 'line-color': PAPER, 'line-width': 6, 'line-opacity': 0.9 }
 	});
 	map.addLayer({
-		id: 'plantmap-canopy-line',
+		id: 'app-canopy-line',
 		type: 'line',
 		source: SOURCES.canopy,
 		layout: { 'line-join': 'round' },
@@ -195,7 +195,7 @@ export function addTreeLayers(map: Map) {
 		}
 	});
 	map.addLayer({
-		id: 'plantmap-trunk-shadow',
+		id: 'app-trunk-shadow',
 		type: 'circle',
 		source: SOURCES.trunks,
 		filter: ['!', ['get', 'faded']],
@@ -221,7 +221,7 @@ export function addTreeLayers(map: Map) {
 		}
 	});
 	map.addLayer({
-		id: 'plantmap-trunk-label',
+		id: 'app-trunk-label',
 		type: 'symbol',
 		source: SOURCES.trunks,
 		minzoom: 16,
@@ -246,7 +246,7 @@ export function addTreeLayers(map: Map) {
 	});
 }
 
-const rasterLayer = (basemap: Basemap) => `plantmap-basemap-${basemap.id}`;
+const rasterLayer = (basemap: Basemap) => `app-basemap-${basemap.id}`;
 
 /** Layers of the loaded vector style that would cover raster base maps. */
 export interface StyleCover {

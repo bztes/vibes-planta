@@ -13,7 +13,7 @@
 	let creating = $state(false);
 </script>
 
-<svelte:head><title>{t`Plans`} · Plantmap</title></svelte:head>
+<svelte:head><title>{t`Plans`} · Planta</title></svelte:head>
 
 <PageContainer>
 	<PageHeader

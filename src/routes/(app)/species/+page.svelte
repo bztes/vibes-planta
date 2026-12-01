@@ -15,7 +15,7 @@
 	let adding = $state(false);
 </script>
 
-<svelte:head><title>{t`Species`} · Plantmap</title></svelte:head>
+<svelte:head><title>{t`Species`} · Planta</title></svelte:head>
 
 <PageContainer>
 	<PageHeader

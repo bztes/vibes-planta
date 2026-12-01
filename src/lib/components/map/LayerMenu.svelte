@@ -4,7 +4,7 @@
 	import type { Basemap } from '#lib/basemaps.ts';
 	import Switch from '#lib/components/ui/Switch.svelte';
 
-	const STORAGE_KEY = 'plantmap:basemap';
+	const STORAGE_KEY = 'planta:basemap';
 
 	interface Props {
 		value: string | null;

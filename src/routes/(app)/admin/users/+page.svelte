@@ -9,7 +9,7 @@
 	const me = $derived(await getCurrentUser());
 </script>
 
-<svelte:head><title>{t`Users`} · {t`Admin`} · Plantmap</title></svelte:head>
+<svelte:head><title>{t`Users`} · {t`Admin`} · Planta</title></svelte:head>
 
 <section>
 	<h2 class="mb-3 font-medium text-stone-900">{t`Users (${users.length})`}</h2>

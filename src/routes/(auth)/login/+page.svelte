@@ -16,7 +16,7 @@
 	);
 </script>
 
-<svelte:head><title>{t`Sign in`} · Plantmap</title></svelte:head>
+<svelte:head><title>{t`Sign in`} · Planta</title></svelte:head>
 
 <AuthCard title={t`Welcome back`} description={t`Sign in to continue planning your trees.`}>
 	<form {...signIn} class="flex flex-col gap-4">
